@@ -1,0 +1,3 @@
+# contact-scorer
+
+Usage notes.

@@ -1,0 +1,3 @@
+# shift-planner
+
+Usage notes.
