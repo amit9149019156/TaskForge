@@ -1,3 +1,0 @@
-# receipt-scanner
-
-Usage notes.

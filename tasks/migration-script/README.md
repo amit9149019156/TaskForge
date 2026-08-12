@@ -1,3 +1,0 @@
-# migration-script
-
-Usage notes.

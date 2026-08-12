@@ -1,3 +1,0 @@
-# webhook-relay
-
-Usage notes.
