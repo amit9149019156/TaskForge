@@ -1,3 +1,0 @@
-# performance-monitor
-
-Usage notes.
