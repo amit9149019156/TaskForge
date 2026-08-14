@@ -1,3 +1,0 @@
-# order-processor
-
-Usage notes.

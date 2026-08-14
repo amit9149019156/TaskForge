@@ -1,3 +1,0 @@
-# payment-processor
-
-Usage notes.
