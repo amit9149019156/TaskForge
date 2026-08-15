@@ -1,3 +1,0 @@
-# email-campaign
-
-Usage notes.

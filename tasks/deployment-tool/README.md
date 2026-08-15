@@ -1,3 +1,0 @@
-# deployment-tool
-
-Usage notes.
