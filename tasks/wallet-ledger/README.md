@@ -1,3 +1,0 @@
-# wallet-ledger
-
-Usage notes.
