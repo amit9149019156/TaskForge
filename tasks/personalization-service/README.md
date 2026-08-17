@@ -1,3 +1,0 @@
-# personalization-service
-
-Usage notes.

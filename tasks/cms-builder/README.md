@@ -1,3 +1,0 @@
-# cms-builder
-
-Usage notes.

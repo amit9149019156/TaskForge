@@ -1,3 +1,0 @@
-# xml-normalizer
-
-Usage notes.

@@ -1,3 +1,0 @@
-# audio-converter
-
-Usage notes.
