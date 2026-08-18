@@ -1,3 +1,0 @@
-# asset-optimizer
-
-Usage notes.

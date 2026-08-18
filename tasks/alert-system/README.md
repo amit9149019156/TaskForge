@@ -1,3 +1,0 @@
-# alert-system
-
-Usage notes.
