@@ -1,3 +1,0 @@
-# code-reviewer
-
-Usage notes.
