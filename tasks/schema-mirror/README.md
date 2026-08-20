@@ -1,3 +1,0 @@
-# schema-mirror
-
-Usage notes.

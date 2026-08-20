@@ -1,3 +1,0 @@
-# vault-keeper
-
-Usage notes.
