@@ -1,3 +1,0 @@
-# comment-moderator
-
-Usage notes.

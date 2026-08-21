@@ -1,3 +1,0 @@
-# document-parser
-
-Usage notes.
