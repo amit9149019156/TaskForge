@@ -1,0 +1,3 @@
+# automated-manager
+
+Usage notes.

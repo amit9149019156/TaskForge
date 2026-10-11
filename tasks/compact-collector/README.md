@@ -1,0 +1,3 @@
+# compact-collector
+
+Usage notes.
