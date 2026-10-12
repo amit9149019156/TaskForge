@@ -1,0 +1,3 @@
+# elastic-pipeline
+
+Usage notes.

@@ -1,0 +1,3 @@
+# atomic-aggregator
+
+Usage notes.
