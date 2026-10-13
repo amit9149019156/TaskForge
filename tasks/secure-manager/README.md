@@ -1,0 +1,3 @@
+# secure-manager
+
+Usage notes.
