@@ -1,0 +1,3 @@
+# instant-optimizer
+
+Usage notes.
