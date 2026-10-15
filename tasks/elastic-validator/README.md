@@ -1,0 +1,3 @@
+# elastic-validator
+
+Usage notes.
