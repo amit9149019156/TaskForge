@@ -1,0 +1,3 @@
+# granular-aggregator
+
+Usage notes.

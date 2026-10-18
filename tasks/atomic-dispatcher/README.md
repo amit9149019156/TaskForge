@@ -1,0 +1,3 @@
+# atomic-dispatcher
+
+Usage notes.
