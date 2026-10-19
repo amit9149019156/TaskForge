@@ -1,0 +1,3 @@
+# smart-dashboard
+
+Usage notes.

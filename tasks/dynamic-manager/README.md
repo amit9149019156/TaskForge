@@ -1,0 +1,3 @@
+# dynamic-manager
+
+Usage notes.

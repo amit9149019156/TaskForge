@@ -1,0 +1,3 @@
+# flexible-collector
+
+Usage notes.
