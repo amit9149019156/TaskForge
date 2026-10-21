@@ -1,0 +1,7 @@
+{
+  "task": "federated-handler",
+  "tags": [
+    "experimental",
+    "legacy"
+  ]
+}

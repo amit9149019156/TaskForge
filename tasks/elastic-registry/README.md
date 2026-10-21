@@ -1,0 +1,3 @@
+# elastic-registry
+
+Usage notes.

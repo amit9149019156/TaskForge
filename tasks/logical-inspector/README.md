@@ -1,0 +1,3 @@
+# logical-inspector
+
+Usage notes.
