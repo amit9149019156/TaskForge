@@ -1,0 +1,3 @@
+# automated-planner
+
+Usage notes.

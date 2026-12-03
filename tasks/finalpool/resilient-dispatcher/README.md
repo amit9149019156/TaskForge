@@ -1,0 +1,3 @@
+# resilient-dispatcher
+
+Usage notes.
